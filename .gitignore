@@ -1,0 +1,22 @@
+# --- data & checkpoints (not tracked) ---
+data/
+download_ckpts/
+output/
+
+# --- python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# --- jupyter ---
+.ipynb_checkpoints/
+
+# --- editor / os ---
+.vscode/
+.idea/
+.DS_Store
+
+# --- dev-only duplicate files (kept on the 'dev' branch only) ---
+mdistiller/distillers/*copy.py
